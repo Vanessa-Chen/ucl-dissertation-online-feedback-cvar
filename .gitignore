@@ -1,0 +1,19 @@
+.DS_Store
+.venv/
+.repro_venv/
+.matplotlib-cache/
+__pycache__/
+*.pyc
+
+# Licensed or locally reconstructed input data
+data/*.csv
+!data/README.md
+output/online_feedback_scenario_wealth_adaptive_cvar/inputs/*.csv
+!output/online_feedback_scenario_wealth_adaptive_cvar/inputs/README.md
+
+# Large generated paths (summary outputs are committed under results/)
+output/online_feedback_scenario_wealth_adaptive_cvar/*_daily_path.csv
+output/online_feedback_scenario_wealth_adaptive_cvar/*_weights.csv
+output/online_feedback_scenario_wealth_adaptive_cvar/*_events.csv
+output/online_feedback_scenario_wealth_adaptive_cvar/*_parameters.csv
+

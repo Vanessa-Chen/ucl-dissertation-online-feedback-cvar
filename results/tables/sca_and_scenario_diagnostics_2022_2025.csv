@@ -1,0 +1,2 @@
+Optimisation dates,Genuine adjacent paths per 60-month window,SCA convergence tolerance,SCA maximum iterations,SCA convergence rate,Mean SCA iterations,Maximum SCA iterations used,Mean final anchor change,Maximum final anchor change,Mean exact DD violation,Maximum exact DD violation
+48,59,1e-05,3,1.0,2.3958333333333335,3,1.8346267725717196e-09,2.6452189810961813e-08,0.0006902836196035442,0.029252265903101038
